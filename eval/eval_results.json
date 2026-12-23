@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "runs_per_task": 1,
+    "note": "",
+    "schema_version": 2,
+    "generated_at": "2026-12-20T13:14:06+00:00",
+    "tasks": [
+      "mixed_work_personal",
+      "ai_and_research",
+      "regional_shopping",
+      "custom_rule_priority",
+      "small_window",
+      "news_and_social"
+    ],
+    "pricing_per_1M_assumed": {
+      "gemini-2.5-flash-lite": [
+        0.1,
+        0.4
+      ],
+      "gemini-2.5-flash": [
+        0.3,
+        2.5
+      ],
+      "gemini-2.0-flash": [
+        0.1,
+        0.4
+      ],
+      "gemini-3.5-flash-lite": [
+        0.1,
+        0.4
+      ]
+    },
+    "price_override": null
+  },
+  "summary": [
+    {
+      "model": "gemini:gemini-3.5-flash-lite",
+      "runs_total": 6,
+      "success": "6/6 (100%)",
+      "valid_json_1": "6/6 (100%)",
+      "valid_json_final": "6/6 (100%)",
+      "avg_latency_ms": "1235 ms",
+      "avg_ttft_ms": "984 ms",
+      "avg_first_attempt_ms": "1235 ms",
+      "api_errors": 0,
+      "cost": "$0.00067 (est. paid; $0 free tier)"
+    },
+    {
+      "model": "ollama:llama3.2",
+      "runs_total": 6,
+      "success": "3/6 (50%)",
+      "valid_json_1": "0/6 (0%)",
+      "valid_json_final": "4/6 (67%)",
+      "avg_latency_ms": "33168 ms",
+      "avg_ttft_ms": "2185 ms",
+      "avg_first_attempt_ms": "22407 ms",
+      "api_errors": 0,
+      "cost": "$0 (local)"
+    }
+  ],
+  "tasks": {
+    "gemini:gemini-3.5-flash-lite": [
+      {
+        "task_id": "mixed_work_personal",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1631.4,
+        "ttft_ms": 1027.6,
+        "first_attempt_ms": 1631.4,
+        "prompt_tokens": 758,
+        "completion_tokens": 221,
+        "cost_usd": 0.0001642,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Dev",
+              "color": "blue",
+              "tabIds": [
+                101,
+                102
+              ]
+            },
+            {
+              "name": "Docs",
+              "color": "green",
+              "tabIds": [
+                103
+              ]
+            },
+            {
+              "name": "Mail",
+              "color": "red",
+              "tabIds": [
+                104
+              ]
+            },
+            {
+              "name": "Video",
+              "color": "purple",
+              "tabIds": [
+                105
+              ]
+            },
+            {
+              "name": "Shopping",
+              "color": "yellow",
+              "tabIds": [
+                106
+              ]
+            }
+          ],
+          "summary": "Organized 6 tabs into 5 distinct native groups."
+        },
+        "run": 1
+      },
+      {
+        "task_id": "ai_and_research",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1050.9,
+        "ttft_ms": 784.3,
+        "first_attempt_ms": 1050.9,
+        "prompt_tokens": 670,
+        "completion_tokens": 94,
+        "cost_usd": 0.0001046,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "AI",
+              "color": "purple",
+              "tabIds": [
+                201,
+                202,
+                203,
+                204,
+                205
+              ]
+            }
+          ],
+          "summary": "Grouped all AI-related development, documentation, and chat tabs together."
+        },
+        "run": 1
+      },
+      {
+        "task_id": "regional_shopping",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1086.5,
+        "ttft_ms": 879.2,
+        "first_attempt_ms": 1086.5,
+        "prompt_tokens": 664,
+        "completion_tokens": 87,
+        "cost_usd": 0.0001012,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Shopping",
+              "color": "orange",
+              "tabIds": [
+                301,
+                302,
+                303
+              ]
+            }
+          ],
+          "summary": "Grouped shopping tabs together. Hacker News was left ungrouped as it does not fit other topics."
+        },
+        "run": 1
+      },
+      {
+        "task_id": "custom_rule_priority",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1138.6,
+        "ttft_ms": 1138.3,
+        "first_attempt_ms": 1138.6,
+        "prompt_tokens": 654,
+        "completion_tokens": 89,
+        "cost_usd": 0.000101,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Atlas Launch",
+              "color": "purple",
+              "tabIds": [
+                401,
+                402,
+                403
+              ]
+            }
+          ],
+          "summary": "Grouped Atlas launch related tabs together; BBC News was skipped as it didn't fit any group."
+        },
+        "run": 1
+      },
+      {
+        "task_id": "small_window",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1287.0,
+        "ttft_ms": 1211.1,
+        "first_attempt_ms": 1287.0,
+        "prompt_tokens": 549,
+        "completion_tokens": 69,
+        "cost_usd": 8.25e-05,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Dev",
+              "color": "blue",
+              "tabIds": [
+                501,
+                502
+              ]
+            }
+          ],
+          "summary": "Grouped development and documentation tabs together."
+        },
+        "run": 1
+      },
+      {
+        "task_id": "news_and_social",
+        "valid_attempt_1": true,
+        "valid_final": true,
+        "success": true,
+        "attempts": 1,
+        "latency_ms": 1215.8,
+        "ttft_ms": 860.8,
+        "first_attempt_ms": 1215.8,
+        "prompt_tokens": 671,
+        "completion_tokens": 125,
+        "cost_usd": 0.0001171,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "News",
+              "color": "blue",
+              "tabIds": [
+                601,
+                602
+              ]
+            },
+            {
+              "name": "Social",
+              "color": "purple",
+              "tabIds": [
+                603,
+                604,
+                605
+              ]
+            }
+          ],
+          "summary": "Organized open tabs into News and Social groups according to the user instruction."
+        },
+        "run": 1
+      }
+    ],
+    "ollama:llama3.2": [
+      {
+        "task_id": "mixed_work_personal",
+        "valid_attempt_1": false,
+        "valid_final": false,
+        "success": false,
+        "attempts": 2,
+        "latency_ms": 49166.1,
+        "ttft_ms": 2182.6,
+        "first_attempt_ms": 32791.2,
+        "prompt_tokens": 1790,
+        "completion_tokens": 584,
+        "cost_usd": 0.0,
+        "errors": [
+          "groups[3].tabIds must be a non-empty array of integers."
+        ],
+        "plan": null,
+        "run": 1
+      },
+      {
+        "task_id": "ai_and_research",
+        "valid_attempt_1": false,
+        "valid_final": true,
+        "success": true,
+        "attempts": 2,
+        "latency_ms": 31208.7,
+        "ttft_ms": 2195.4,
+        "first_attempt_ms": 24131.3,
+        "prompt_tokens": 1535,
+        "completion_tokens": 342,
+        "cost_usd": 0.0,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "AI",
+              "color": "blue",
+              "tabIds": [
+                201,
+                202,
+                203,
+                204,
+                205
+              ]
+            }
+          ],
+          "summary": "AI"
+        },
+        "run": 1
+      },
+      {
+        "task_id": "regional_shopping",
+        "valid_attempt_1": false,
+        "valid_final": true,
+        "success": true,
+        "attempts": 2,
+        "latency_ms": 33335.6,
+        "ttft_ms": 2187.0,
+        "first_attempt_ms": 24749.7,
+        "prompt_tokens": 1535,
+        "completion_tokens": 386,
+        "cost_usd": 0.0,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Shopping",
+              "color": "blue",
+              "tabIds": [
+                301,
+                302,
+                303
+              ]
+            },
+            {
+              "name": "News",
+              "color": "grey",
+              "tabIds": [
+                304
+              ]
+            }
+          ],
+          "summary": "Organized tabs"
+        },
+        "run": 1
+      },
+      {
+        "task_id": "custom_rule_priority",
+        "valid_attempt_1": false,
+        "valid_final": false,
+        "success": false,
+        "attempts": 2,
+        "latency_ms": 37803.6,
+        "ttft_ms": 2175.9,
+        "first_attempt_ms": 20619.1,
+        "prompt_tokens": 1494,
+        "completion_tokens": 440,
+        "cost_usd": 0.0,
+        "errors": [
+          "Field 'summary' must be a non-empty string.",
+          "Field 'groups' must be an array."
+        ],
+        "plan": null,
+        "run": 1
+      },
+      {
+        "task_id": "small_window",
+        "valid_attempt_1": false,
+        "valid_final": true,
+        "success": true,
+        "attempts": 2,
+        "latency_ms": 12523.4,
+        "ttft_ms": 2185.6,
+        "first_attempt_ms": 6524.1,
+        "prompt_tokens": 1103,
+        "completion_tokens": 106,
+        "cost_usd": 0.0,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "Dev",
+              "color": "blue",
+              "tabIds": [
+                501,
+                502
+              ]
+            }
+          ],
+          "summary": "Development"
+        },
+        "run": 1
+      },
+      {
+        "task_id": "news_and_social",
+        "valid_attempt_1": false,
+        "valid_final": true,
+        "success": false,
+        "attempts": 2,
+        "latency_ms": 34970.4,
+        "ttft_ms": 2183.2,
+        "first_attempt_ms": 25624.6,
+        "prompt_tokens": 1557,
+        "completion_tokens": 398,
+        "cost_usd": 0.0,
+        "errors": [],
+        "plan": {
+          "groups": [
+            {
+              "name": "News",
+              "color": "blue",
+              "tabIds": [
+                602
+              ]
+            },
+            {
+              "name": "Social",
+              "color": "red",
+              "tabIds": [
+                603,
+                605
+              ]
+            }
+          ],
+          "summary": "News and Social"
+        },
+        "run": 1
+      }
+    ]
+  }
+}

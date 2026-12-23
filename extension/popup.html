@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"><title>Smart Tab Manager</title></head>
+<body>
+  <section>
+    <h1>Group tabs</h1>
+    <div class="seg" role="radiogroup" aria-label="Group by">
+      <button data-mode="domain" role="radio">By website</button>
+      <button data-mode="topic" role="radio">By topic</button>
+    </div>
+    <div class="row">
+      <button id="group" class="primary">Group this window</button>
+      <button id="ungroup">Ungroup</button>
+    </div>
+    <label class="check"><input type="checkbox" id="auto"> Group new tabs automatically</label>
+    <details>
+      <summary>Custom project rules</summary>
+      <textarea id="rules" rows="3" placeholder="Atlas launch: atlas, jira.com/atlas&#10;Thesis: arxiv.org, scholar.google"></textarea>
+      <p class="hint">One rule per line: group name, then keywords matched as whole words in each tab's URL and title. Used in topic mode.</p>
+    </details>
+  </section>
+  <section>
+    <h1>AI group (streaming)</h1>
+    <div class="row">
+      <input id="ai-instruction" placeholder="Optional instruction (e.g. group by project)">
+      <button id="ai-group" class="primary">Group with AI</button>
+      <button id="ai-stop" hidden>Stop</button>
+    </div>
+    <pre id="ai-stream" hidden></pre>
+    <p id="ai-meta" class="hint" hidden></p>
+    <details>
+      <summary>AI settings (Gemini Flash / Ollama)</summary>
+      <label class="field">Provider
+        <select id="ai-provider">
+          <option value="gemini">Gemini Flash</option>
+          <option value="ollama">Ollama (local)</option>
+        </select>
+      </label>
+      <div id="cfg-gemini">
+        <label class="field">Model
+          <input id="gemini-model" list="gemini-models" placeholder="gemini-3.5-flash-lite">
+          <datalist id="gemini-models">
+            <option value="gemini-3.5-flash-lite"></option>
+            <option value="gemini-3.5-flash"></option>
+            <option value="gemini-2.5-flash-lite"></option>
+            <option value="gemini-2.5-flash"></option>
+          </datalist>
+        </label>
+        <label class="field">API key (stored locally)
+          <input id="gemini-key" type="password" placeholder="AIza...">
+        </label>
+        <label class="check"><input type="checkbox" id="ai-consent"> I understand Gemini receives my tab titles and URLs</label>
+      </div>
+      <div id="cfg-ollama" hidden>
+        <label class="field">Ollama URL
+          <input id="ollama-url" placeholder="http://localhost:11434">
+        </label>
+        <label class="field">Model
+          <input id="ollama-model" placeholder="llama3.2">
+        </label>
+      </div>
+      <p class="hint">Replies are validated against a schema, with one retry that includes the error. Nothing changes in your tabs unless validation passes. Ollama keeps tab data on your machine.</p>
+    </details>
+  </section>
+  <section>
+    <h1>Clean up</h1>
+    <div class="row"><button id="dedupe">Close duplicate tabs</button></div>
+    <div class="row">
+      <button id="stale">Close tabs unused for</button>
+      <select id="days" aria-label="Days unused"><option value="3">3 days</option><option value="7" selected>7 days</option><option value="14">14 days</option><option value="30">30 days</option></select>
+    </div>
+    <p class="hint">Pinned, active, and playing tabs are kept. A session is saved first, so you can undo from Sessions.</p>
+  </section>
+  <section>
+    <h1>Sessions</h1>
+    <div class="row"><input id="name" placeholder="Name this session (optional)"><button id="save" class="primary">Save</button></div>
+    <ul id="list"></ul>
+  </section>
+  <p id="status" role="status"></p>
+  <script src="popup.js"></script>
+</body></html>

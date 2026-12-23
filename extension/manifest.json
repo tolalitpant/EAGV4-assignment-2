@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Tab Manager",
+  "version": "1.2.1",
+  "description": "Group open tabs by website, topic, or AI (Gemini Flash / Ollama), clean up duplicates, and save and restore browsing sessions.",
+  "permissions": ["tabs", "tabGroups", "storage", "alarms"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "http://localhost:11434/*",
+    "http://127.0.0.1:11434/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Smart Tab Manager" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+T" }, "description": "Open Smart Tab Manager" },
+    "group-tabs": { "suggested_key": { "default": "Alt+Shift+G" }, "description": "Group tabs in this window" },
+    "save-session": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "Save this window as a session" }
+  }
+}
